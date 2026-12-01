@@ -5,6 +5,14 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [0.7.0] - 2026-12-01
+
+### Changed
+
+* Bound npm dependency ranges to compatible major versions and use fresh resolution without a committed lockfile.
+* Update test container composition for the current TeqFW DI API.
+* Remove the Markdown lint development dependency and command.
+
 ## [0.6.1] - 2026-11-12
 
 * Fixed Nunjucks package includes and extends to respect package adaptations,
