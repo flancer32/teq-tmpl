@@ -2,60 +2,71 @@
   "name": "@flancer32/teq-tmpl",
   "version": "0.6.1",
   "description": "Node.js package for file-based text template resolution and rendering with application overrides, optional localization, and pluggable engines.",
-  "type": "module",
-  "types": "types.d.ts",
   "keywords": [
-    "teqfw",
-    "tequila framework",
-    "template management",
-    "text rendering",
+    "email",
     "file templates",
+    "localization",
     "mustache",
     "nunjucks",
     "ssr",
-    "localization",
-    "web",
-    "email",
-    "text"
+    "template management",
+    "teqfw",
+    "tequila framework",
+    "text",
+    "text rendering",
+    "web"
   ],
   "homepage": "https://github.com/flancer32/teq-tmpl#readme",
   "bugs": {
     "url": "https://github.com/flancer32/teq-tmpl/issues"
   },
-  "license": "Apache-2.0",
-  "author": {
-    "name": "Alex Gusev",
-    "email": "alex@flancer64.com",
-    "url": "https://github.com/flancer64"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/flancer32/teq-tmpl.git"
   },
+  "license": "Apache-2.0",
+  "author": {
+    "email": "alex@flancer64.com",
+    "name": "Alex Gusev",
+    "url": "https://github.com/flancer64"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/teqfw"
+  },
+  "type": "module",
+  "types": "types.d.ts",
+  "files": [
+    "CHANGELOG.md",
+    "jsconfig.json",
+    "LICENSE",
+    "README.md",
+    "skills/",
+    "src/",
+    "types.d.ts"
+  ],
   "scripts": {
-    "test:unit": "find test/unit -name '*.test.js' -print0 | xargs -0 node --test",
-    "test:integration": "find test/integration -name '*.test.mjs' -print0 | xargs -0 node --test",
     "test": "npm run test:unit && npm run test:integration",
-    "typecheck": "tsc -p jsconfig.json",
-    "lint:md": "markdownlint-cli2 \".agents/skills/**/*.md\" \"ctx/**/*.md\" \"skills/**/*.md\" \"*.md\""
+    "test:integration": "find test/integration -name '*.test.mjs' -print0 | xargs -0 node --test",
+    "test:unit": "find test/unit -name '*.test.js' -print0 | xargs -0 node --test",
+    "typecheck": "tsc -p jsconfig.json"
   },
   "dependencies": {
-    "@teqfw/cfg": ">=2.0.0",
-    "@teqfw/di": ">=2.9.0",
-    "@teqfw/log": ">=2.0.0"
-  },
-  "peerDependencies": {
-    "@teqfw/cli": ">=2.1.0"
+    "@teqfw/cfg": ">=2.0.0 <3.0.0",
+    "@teqfw/di": ">=2.9.0 <3.0.0",
+    "@teqfw/log": ">=2.0.0 <3.0.0"
   },
   "devDependencies": {
-    "@types/mustache": "^4.2.6",
-    "@types/node": "^20.19.43",
-    "@types/nunjucks": "^3.2.6",
-    "markdownlint-cli2": "^0.23.2",
-    "mustache": "^4.2.0",
-    "nunjucks": "^3.2.4",
-    "typescript": "^5.9.3",
-    "typescript-language-server": "^5.3.0"
+    "@types/mustache": ">=4.2.6 <5.0.0",
+    "@types/node": ">=20.19.43 <21.0.0",
+    "@types/nunjucks": ">=3.2.6 <4.0.0",
+    "mustache": ">=4.2.0 <5.0.0",
+    "nunjucks": ">=3.2.4 <4.0.0",
+    "typescript": ">=5.9.3 <6.0.0",
+    "typescript-language-server": ">=5.3.0 <6.0.0"
+  },
+  "peerDependencies": {
+    "@teqfw/cli": ">=2.1.0 <3.0.0"
   },
   "engines": {
     "node": ">=20"
@@ -65,25 +76,12 @@
       "di": {
         "namespaces": [
           {
-            "prefix": "Fl32_Tmpl_",
+            "ext": ".js",
             "path": "./src",
-            "ext": ".js"
+            "prefix": "Fl32_Tmpl_"
           }
         ]
       }
     }
-  },
-  "funding": {
-    "type": "individual",
-    "url": "https://github.com/sponsors/teqfw"
-  },
-  "files": [
-    "skills/",
-    "jsconfig.json",
-    "src/",
-    "CHANGELOG.md",
-    "LICENSE",
-    "README.md",
-    "types.d.ts"
-  ]
+  }
 }

@@ -12,7 +12,7 @@ Specifications relate accepted declarations to bounded observations. Results and
 
 ## Project Checks
 
-`npm test` runs unit and integration tests; `npm run typecheck` checks JavaScript and types; `npm run lint:md` checks Markdown; `adsm-ctx validate` checks context structure and links. `teqfw-esm-validator src --profile base` and `--profile type-regular` check module conventions. `npm pack --dry-run` checks the package file list. None establishes complete product correctness or production host composition.
+`npm test` runs unit and integration tests; `npm run typecheck` checks JavaScript and types; `adsm-ctx validate` checks context structure and links. `teqfw-esm-validator src --profile base` and `--profile type-regular` check module conventions. `npm pack --dry-run` checks the package file list. None establishes complete product correctness or production host composition.
 
 ## Interpreting Results
 

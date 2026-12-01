@@ -14,8 +14,9 @@ const SRC = path.resolve(import.meta.dirname, '../src');
  * @returns {TeqFw_Di_Container} Test container instance.
  */
 export function buildTestContainer() {
-    const container = new Container();
-    container.addNamespaceRoot('Fl32_Tmpl_', SRC, '.js');
+    const container = new Container({
+        namespaces: [{prefix: 'Fl32_Tmpl_', target: SRC, defaultExt: '.js'}],
+    });
     container.enableTestMode();
     container.register('TeqFw_Log_Provider$', {
         forSource: () => ({

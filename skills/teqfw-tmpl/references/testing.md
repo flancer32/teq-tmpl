@@ -11,12 +11,10 @@ npm run test:unit
 npm run test:integration
 npm test
 npm run typecheck
-npm run lint:md
 ```
 
 `npm test` runs unit and integration tests. `npm run typecheck` runs
-`tsc -p jsconfig.json` without emitting compiled files. Markdown lint covers
-the project skill, context, package skill, and root Markdown files.
+`tsc -p jsconfig.json` without emitting compiled files.
 
 ## Coverage boundary
 
@@ -38,6 +36,5 @@ When changing a component:
   changes.
 
 After JavaScript, JSDoc, declaration, or `jsconfig.json` changes, run
-`npm run typecheck` and `npm test`. After skill or Markdown changes, run
-`npm run lint:md` and inspect `npm pack --dry-run` to confirm the complete
+`npm run typecheck` and `npm test`. After skill or Markdown changes, inspect `npm pack --dry-run` to confirm the complete
 `skills/teqfw-tmpl/` tree is published.
